@@ -14,6 +14,7 @@ Localizzazione italiana amatoriale e completa del primo *Ace Attorney Investigat
 - **Le grafiche:** menu, pulsanti, fumetti delle esclamazioni, scritte animate, Agenda, Logica, mappe, documenti, insegne e cartelli degli ambienti.
 - **Il carattere dei dialoghi:** è quello della trilogia ufficiale in italiano, con le sue lettere accentate e la sua spaziatura.
 - **Le voci:** tutte le esclamazioni vocali sono in italiano. Quelle di Edgeworth («Obiezione!», «Un attimo!», «Ecco!») e l'«Obiezione!» di Franziska vengono dalla trilogia ufficiale. Le altre, che nella trilogia non esistono, sono state doppiate: l'«Altolà!» di Shi-Long Lang, l'«Eureka!» di Edgeworth e le «Obiezione!» di altri tre personaggi.
+- **I comandi vocali:** il gioco riconosce le esclamazioni gridate in italiano. Quando accanto ai pulsanti compare la Y con il microfono, tieni premuto Y, aspetta mezzo secondo e grida la frase che appare: «Un attimo!», «Obiezione!», «Ecco!» o «Eureka!».
 
 ### I cinque casi
 
