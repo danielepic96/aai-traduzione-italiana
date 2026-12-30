@@ -47,9 +47,9 @@ Se il programma segnala una ROM non valida, la copia è di un'altra regione, è 
 | | ROM europea originale | ROM con la patch v1.0 |
 |---|---|---|
 | Dimensione | 67.108.864 byte | 67.108.864 byte |
-| CRC32 | `4352DFC3` | `B9DA3D64` |
-| MD5 | `d7d7289a44188792ad50909d24602d88` | `3e761b636233c4916576e39d0f6531d9` |
-| SHA-1 | `9b144d75a109f0c9f392afbb02713bd897fc26fc` | `921016dbbbe46026b004c9718f5f9698c310082c` |
+| CRC32 | `4352DFC3` | `8590D86A` |
+| MD5 | `d7d7289a44188792ad50909d24602d88` | `b57e3391f06d6b34cd34007a32f8c45b` |
+| SHA-1 | `9b144d75a109f0c9f392afbb02713bd897fc26fc` | `2873dc1ab2b57e3046eeca8dec365a81c8dfe3d9` |
 
 ## Segnalazioni
 
